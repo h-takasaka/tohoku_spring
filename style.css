@@ -110,6 +110,42 @@ main {
     background-color: #d4a24a;
 }
 
+/* 温泉豆知識セクション */
+#onsen-tips {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: #EFEAE4;
+    border-radius: 12px;
+}
+
+#onsen-tips h2 {
+    text-align: center;
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-top: 0;
+    margin-bottom: 2rem;
+}
+
+.tips-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.tip-card {
+    background-color: var(--card-bg-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px var(--shadow-color);
+}
+
+.tip-card h3 {
+    margin-top: 0;
+    color: var(--primary-color);
+    font-size: 1.2rem;
+}
+
 footer {
     text-align: center;
     padding: 1.5rem;
